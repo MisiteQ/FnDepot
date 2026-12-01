@@ -87,23 +87,6 @@
                             "size": 777203
                         }
                     }
-                },
-                "2.42.23": {
-                    "changelog": "v2.42.23 风扇检测修复与显卡自动检测去重（Issue #46 / #36）<br>① 风扇检测修复：读不到风扇时自动探测 ITE IT87xx / Nuvoton NCT 温控芯片并尝试加载 it87 / nct6775 内核驱动（含 force_id）；ARM 无转速回读时降级读取 PWM 档位/占空比；新增设置项「自动加载风扇驱动」（默认开启）<br>② 显卡自动检测去重修复：修复型号名超长导致「自动检测填充」重复添加、型号名混入 PCI 槽位号的问题",
-                    "updated_at": "2026-12-01T11:01:57+08:00",
-                    "os_min_version": "0.9.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./fnmonitor/fpk/fnmonitor-2.42.23-x86.fpk",
-                            "sha256": "996bcce17e5edc7809e2cf51befdab3bdacf8dba81eace4d48a124c10bcbd151",
-                            "size": 771689
-                        },
-                        "arm": {
-                            "download_url": "./fnmonitor/fpk/fnmonitor-2.42.23-arm.fpk",
-                            "sha256": "e4ddd3436969f4566d5cbb9ebae059b5bfef6e36a249768d941700b504bd197d",
-                            "size": 771676
-                        }
-                    }
                 }
             }
         },
