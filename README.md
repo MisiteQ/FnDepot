@@ -73,8 +73,8 @@ FnDepot/
     ├── ICON.PNG             # 应用图标
     ├── README.md            # 应用详情说明
     └── fpk/                 # 各架构安装包
-        ├── qdocumentdistributor-1.0.7-x86.fpk
-        └── qdocumentdistributor-1.0.7-arm.fpk
+        ├── qdocumentdistributor-1.0.8-x86.fpk
+        └── qdocumentdistributor-1.0.8-arm.fpk
 ```
 `fnpack.json` 中的资源与安装包均使用相对路径定位，随仓库一起分发。
 
