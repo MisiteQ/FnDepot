@@ -42,8 +42,9 @@ FnDepot/
 │   ├── ICON.PNG             # 应用图标
 │   ├── README.md            # 应用详情说明
 │   ├── docs/screenshots/    # 设置页等截图
-│   └── fpk/                 # 安装包（通用单包，x86/arm64 通装）
-│       └── fnmonitor-2.42.29.fpk
+│   └── fpk/                 # 安装包（x86 / arm 分架构）
+│       ├── fnmonitor-2.42.32-x86.fpk
+│       └── fnmonitor-2.42.32-arm.fpk
 ├── github-plus-plus/        # GitHub++ 加速器应用目录
 │   ├── ICON.PNG             # 应用图标
 │   ├── README.md            # 应用详情说明
