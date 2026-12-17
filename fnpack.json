@@ -334,7 +334,8 @@
             "display_name": "QReNamer 批量重命名",
             "desc": "飞牛 fnOS 上的批量文件重命名工作台：规则链、实时预览、冲突检测、预设保存，对标桌面端 renamer 交互。",
             "platform": [
-                "x86"
+                "x86",
+                "arm"
             ],
             "categories": [
                 "系统工具"
@@ -357,8 +358,13 @@
                     "packages": {
                         "x86": {
                             "download_url": "./QReNamer/fpk/QReNamer-0.1.0-x86.fpk",
-                            "sha256": "c4f66e1dd7321e327848b4711175da8f3033244e4769ef534c2a4a04c6cb4c0a",
-                            "size": 2996668
+                            "sha256": "55e8662bfeece63f220993765f1460940a573fc926cfbc5ade59be12d0dd6ee4",
+                            "size": 2996650
+                        },
+                        "arm": {
+                            "download_url": "./QReNamer/fpk/QReNamer-0.1.0-arm.fpk",
+                            "sha256": "2d2191e44b2ed8288fa646cc6bf81ade3ba8f89a75e8e9d94a7ae89d40fffbaa",
+                            "size": 3084040
                         }
                     },
                     "updated_at": "2026-12-17T12:46:00+08:00"
