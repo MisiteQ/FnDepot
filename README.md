@@ -25,6 +25,7 @@ https://github.com/MisiteQ/FnDepot
 | [QLink2Desktop](https://github.com/MisiteQ/FnDepot/blob/main/qlink2desktop/README.md) | 把本机端口、Docker 容器、局域网或公网服务一键放到飞牛桌面：自动发现本机端口与容器一键注册为原生桌面应用，支持反向代理、SSH 隧道、四层端口转发（TCP/UDP）、网页快捷方式、文字图标生成、自动抓取站点图标（查找过程可见）、外网访问四模式可选（飞牛 ID / 仅内网 / fnOS 反代 / 自定义公网反代），飞牛统一网关零端口接入 | x86 / arm |
 | [炸弹杰克 (bombjackgame)](https://github.com/MisiteQ/FnDepot/blob/main/bombjackgame/README.md) | 经典 FC 游戏《Mighty Bomb Jack》（Tecmo/Tehkan，1986 街机/1987 FC）完全离线版：桌面窗口直接游玩，6 槽位磁盘存档、自定义按键、暂停、截图、音量、全屏，无端口无后台 | x86 / arm |
 | [QDD 文档分发](https://github.com/MisiteQ/FnDepot/blob/main/qdocumentdistributor/README.md) | fnOS 文档分发与授权工具：多目录扫描自动分类、全类型在线预览（图片/PDF/Office/音视频）、批量打包 / Excel 导出、多用户目录授权 | x86 / arm |
+| [QReNamer 批量重命名](https://github.com/MisiteQ/FnDepot/blob/main/qrenamer/README.md) | fnOS 批量文件重命名工作台：规则链（替换/删除/插入/序号/大小写/简繁/元数据）、实时预览、冲突检测、预设保存，对标桌面端 renamer 交互 | x86 |
 
 ## 🗂 仓库结构
 
