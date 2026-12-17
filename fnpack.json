@@ -330,7 +330,7 @@
                 }
             }
         },
-        "qrenamer": {
+        "QReNamer": {
             "display_name": "QReNamer 批量重命名",
             "desc": "飞牛 fnOS 上的批量文件重命名工作台：规则链、实时预览、冲突检测、预设保存，对标桌面端 renamer 交互。",
             "platform": [
@@ -339,8 +339,8 @@
             "categories": [
                 "系统工具"
             ],
-            "icon_url": "./qrenamer/ICON.PNG",
-            "readme_url": "./qrenamer/README.md",
+            "icon_url": "./QReNamer/ICON.PNG",
+            "readme_url": "./QReNamer/README.md",
             "bug_report_url": "https://github.com/MisiteQ/QReNamer/issues",
             "maintainer": "Misite齊",
             "maintainer_url": "https://github.com/MisiteQ",
@@ -356,12 +356,12 @@
                     "os_min_version": "1.1.3100",
                     "packages": {
                         "x86": {
-                            "download_url": "./qrenamer/fpk/qrenamer-0.1.0-x86.fpk",
-                            "sha256": "e0e13e65fba5156542b5ca3cd5813a300c9a4864199d94c2c35869ab13aa2d8f",
-                            "size": 2996671
+                            "download_url": "./QReNamer/fpk/QReNamer-0.1.0-x86.fpk",
+                            "sha256": "c4f66e1dd7321e327848b4711175da8f3033244e4769ef534c2a4a04c6cb4c0a",
+                            "size": 2996668
                         }
                     },
-                    "updated_at": "2026-12-17T12:40:00+08:00"
+                    "updated_at": "2026-12-17T12:46:00+08:00"
                 }
             }
         }
