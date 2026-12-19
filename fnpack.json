@@ -1,358 +1,358 @@
 {
-    "schema_version": "2",
-    "source_info": {
-        "name": "MisiteQ 应用源",
-        "author": "MisiteQ",
-        "homepage": "https://github.com/MisiteQ/FnDepot",
-        "description": "MisiteQ 的飞牛 fnOS 第三方应用源：惬意阅读 QYRead（私人书库与阅读中心）、飞牛监控 fnMonitor（系统监控面板）、GitHub++ 加速器（GitHub / Docker 加速）、时钟天气 QTWeather（桌面时钟天气小部件）、QLink2Desktop（把本机端口 / Docker / 局域网与公网服务一键放到飞牛桌面）、炸弹杰克（经典 FC 游戏 Mighty Bomb Jack 离线版）、QDD 文档分发（轻量文档分发管理与授权工具）。"
-    },
-    "apps": {
-        "qyread": {
-            "display_name": "惬意阅读",
-            "desc": "飞牛 fnOS 上的私人书库与阅读中心：聚合搜书下载、多格式书架管理与沉浸阅读听书，数据仅保存在 NAS 本机。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "影音娱乐",
-                "教育学习"
-            ],
-            "icon_url": "./qyread/ICON.PNG",
-            "readme_url": "./qyread/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/QYRead/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "package",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "8344",
-            "releases": {
-                "0.1.30": {
-                    "changelog": "修复小说下载全部失败（部分书源书籍链接为相对路径未补全，fetch 直接报错，#3）；新增阅读「上下边距」调节，手机全屏阅读避开挖孔/刘海遮挡文字（#4）。",
-                    "os_min_version": "1.1.8",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./qyread/fpk/qyread-0.1.30-x86.fpk",
-                            "sha256": "a5cc61a6d066d479b5b019daa14e4713217af4710d839cc690ace89a0f8ef994",
-                            "size": 28015143
-                        },
-                        "arm": {
-                            "download_url": "./qyread/fpk/qyread-0.1.30-arm.fpk",
-                            "sha256": "ca00df7b6f6f41363ae50741cac3802d585e0497251ac0fa69299f258d5cc3be",
-                            "size": 27988527
-                        }
-                    },
-                    "updated_at": "2026-10-23T10:10:12+08:00"
-                }
+  "schema_version": "2",
+  "source_info": {
+    "name": "MisiteQ 应用源",
+    "author": "MisiteQ",
+    "homepage": "https://github.com/MisiteQ/FnDepot",
+    "description": "MisiteQ 的飞牛 fnOS 第三方应用源：惬意阅读 QYRead（私人书库与阅读中心）、飞牛监控 fnMonitor（系统监控面板）、GitHub++ 加速器（GitHub / Docker 加速）、时钟天气 QTWeather（桌面时钟天气小部件）、QLink2Desktop（把本机端口 / Docker / 局域网与公网服务一键放到飞牛桌面）、炸弹杰克（经典 FC 游戏 Mighty Bomb Jack 离线版）、QDD 文档分发（轻量文档分发管理与授权工具）。"
+  },
+  "apps": {
+    "qyread": {
+      "display_name": "惬意阅读",
+      "desc": "飞牛 fnOS 上的私人书库与阅读中心：聚合搜书下载、多格式书架管理与沉浸阅读听书，数据仅保存在 NAS 本机。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "影音娱乐",
+        "教育学习"
+      ],
+      "icon_url": "./qyread/ICON.PNG",
+      "readme_url": "./qyread/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/QYRead/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "8344",
+      "releases": {
+        "0.1.30": {
+          "changelog": "修复小说下载全部失败（部分书源书籍链接为相对路径未补全，fetch 直接报错，#3）；新增阅读「上下边距」调节，手机全屏阅读避开挖孔/刘海遮挡文字（#4）。",
+          "os_min_version": "1.1.8",
+          "packages": {
+            "x86": {
+              "download_url": "./qyread/fpk/qyread-0.1.30-x86.fpk",
+              "sha256": "a5cc61a6d066d479b5b019daa14e4713217af4710d839cc690ace89a0f8ef994",
+              "size": 28015143
+            },
+            "arm": {
+              "download_url": "./qyread/fpk/qyread-0.1.30-arm.fpk",
+              "sha256": "ca00df7b6f6f41363ae50741cac3802d585e0497251ac0fa69299f258d5cc3be",
+              "size": 27988527
             }
-        },
-        "fnmonitor": {
-            "display_name": "fnMonitor",
-            "desc": "fnOS 系统监控面板：实时监控 CPU、内存、磁盘、网络、温度、功耗、GPU 与 Docker，支持历史趋势记录。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "系统工具"
-            ],
-            "icon_url": "https://github.com/MisiteQ/fnmonitor/releases/download/2.42.36/ICON_256.PNG",
-            "readme_url": "./fnmonitor/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/fnmonitor/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "package",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "8777",
-            "releases": {
-                "2.42.36": {
-                    "changelog": "v2.42.36 商店版统一网关 504 修复 + 飞牛窗口切换落库 + EVO 4 风扇直读权限（PR #60，感谢 @prcyu 实机排查）<br>① 网关 504：socket 服务线程不再受 APPSTORE_MODE 守护，始终启动，TCP 8777 与 unix socket 两条路并存<br>② 飞牛窗口切换落库：安装/升级回调写入 sudoers 白名单（限定 psql 参数与目标库 appcenter/trim_sac），运行期 sync_launcher_db() 真正写库；apply_launcher_entry 不再吞 psql 失败<br>③ EVO 4 风扇/电压：仅 root 回调复制专用 python3 到数据分区并 setcap cap_sys_rawio=ep，cmd/main 优先使用，失败回退系统 python3",
-                    "updated_at": "2026-12-19T12:00:00+08:00",
-                    "os_min_version": "1.2.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./fnmonitor/fpk/fnmonitor-2.42.36-x86.fpk",
-                            "sha256": "4a318d5b5a843a8cf43e804d7696a9015d76d94774d13e613fe52200f3880b55",
-                            "size": 767815
-                        },
-                        "arm": {
-                            "download_url": "./fnmonitor/fpk/fnmonitor-2.42.36-arm.fpk",
-                            "sha256": "f7e77b4b80c2be7581d2cf96018be1800621e44a728fd71f90c51dbbd7b5c748",
-                            "size": 767800
-                        }
-                    }
-                },
-                "2.42.35": {
-                    "changelog": "v2.42.35 ZFS 池成员盘误标「未挂载」修复 + 打开方式切换报错静默（Issue #54 / #58）<br>① ZFS 成员盘归属识别（Issue #54）：成员盘（fstype=zfs_member）此前一律误标「未挂载」、容量列无使用率，存在被误当空闲盘拆下/格式化的风险。现后端从 lsblk 识别 zfs_member 成员盘并下发 zfs_member/zfs_mount 字段：单池时直接归属该池挂载点；多池且有 zpool 时解析 zpool status -P 的 by-partuuid 精确反查；无 zpool 时不猜归属。容量列保留盘裸容量口径<br>② 成员盘标签与警示条：前端显示「ZFS 池成员 · volN」；硬盘概述区追加警示条「ZFS 池成员盘 N 块正承载池数据，请勿当作空闲盘拆下或格式化」<br>③ 打开方式切换报错静默（Issue #58）：切换「飞牛桌面打开方式」时，运行期写系统路径 ui/config 与应用中心数据库的失败（Permission denied / sudo 需密码）不再弹给用户，改为仅写 server.log",
-                    "updated_at": "2026-12-18T12:30:00+08:00",
-                    "os_min_version": "1.2.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./fnmonitor/fpk/fnmonitor-2.42.35-x86.fpk",
-                            "sha256": "719a497c80dfec4a721c9c8ffc4cc3d2dccba27153fe6b37cc7415356b3c46b8",
-                            "size": 765291
-                        },
-                        "arm": {
-                            "download_url": "./fnmonitor/fpk/fnmonitor-2.42.35-arm.fpk",
-                            "sha256": "5982aa4e9e14d6ff320dbe9ae728d6afde40178e04828a25c23ddf3ddd8c5004",
-                            "size": 765297
-                        }
-                    }
-                }
-            }
-        },
-        "github-plus-plus": {
-            "display_name": "GitHub++ 加速器",
-            "desc": "飞牛 NAS 上的 GitHub / Docker 加速器：智能测速自动择优加速通道，支持 Git 克隆、网页加速、Release/raw 下载与 Docker 拉取加速，内置 Web 控制台。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "系统工具"
-            ],
-            "icon_url": "./github-plus-plus/ICON.PNG",
-            "readme_url": "./github-plus-plus/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/github-plus-plus/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "root",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "7717",
-            "releases": {
-                "1.0.7": {
-                    "changelog": "飞牛 Docker 管理适配：自动写入镜像加速并切换当前镜像源，保存原状态支持「取消应用」无损还原，无法识别环境回退 daemon.json；安全加固：默认密码强制修改、未改密前接口返回 403、密码不再回显；修复 /api/docker 路由与未知 API 路径响应。已知问题（待排查，非本版引入）：codeload.github.com 拉取 archive 返回 403 Invalid input；gist.github.com 直连探测持续 TLS 失败。",
-                    "os_min_version": "1.0.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./github-plus-plus/fpk/github-plus-plus-1.0.7-x86.fpk",
-                            "sha256": "d8eb60266a27d724be6d7ea828cc1cb91162b9cd2b0ae9fa8f7b1ac5f793ff4c",
-                            "size": 3728389
-                        },
-                        "arm": {
-                            "download_url": "./github-plus-plus/fpk/github-plus-plus-1.0.7-arm.fpk",
-                            "sha256": "770cd8c943c33aac42e20abe91fab873c94e47947e90f805d3f8bbefaa42f792",
-                            "size": 3389613
-                        }
-                    },
-                    "updated_at": "2026-11-18T09:16:18+08:00"
-                }
-            }
-        },
-        "com.qweather.widget": {
-            "display_name": "时钟天气QTWeather",
-            "desc": "桌面时钟+天气小部件：大号时钟带农历，与实时天气、5天预报可独立开关；支持全透明、配色、字号与自定义字体，中国天气网数据无需 Key。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "生活服务"
-            ],
-            "icon_url": "./com.qweather.widget/ICON.PNG",
-            "readme_url": "./com.qweather.widget/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/QTWeather/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "root",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "5698",
-            "releases": {
-                "3.0.8": {
-                    "changelog": "修复「升级弹窗无法更新 / Request failed」与升级瞬间桌面断链的补丁真正落盘：nginx 一律优雅 reload、绝不 restart；安装/升级回调修正启动脚本路径并后台启动；start 增加 flock 并发保护；移除 ui/config 的 accessPerm。",
-                    "updated_at": "2026-11-19T09:04:54+08:00",
-                    "os_min_version": "1.0.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./com.qweather.widget/fpk/com.qweather.widget-3.0.8-x86.fpk",
-                            "sha256": "0cf1e08cf58ed27279e1fb08d5a93f1a47aba6eebb9e81754054b6ae11e43725",
-                            "size": 466610
-                        },
-                        "arm": {
-                            "download_url": "./com.qweather.widget/fpk/com.qweather.widget-3.0.8-arm.fpk",
-                            "sha256": "a45c1f09e2305102bcd47f184f05753b1211128de0dfcbc22649e0810a642ba4",
-                            "size": 466610
-                        }
-                    }
-                }
-            }
-        },
-        "bombjackgame": {
-            "display_name": "炸弹杰克",
-            "desc": "经典 FC《Mighty Bomb Jack》离线版：飞牛桌面直接玩，6 槽位存档、改键、截图、全屏，纯本地无端口无后台。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "游戏地带"
-            ],
-            "icon_url": "./bombjackgame/ICON.PNG",
-            "readme_url": "./bombjackgame/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/mighty-bomb-jack/issues",
-            "maintainer": "Tecmo / Tehkan (Koei Tecmo)",
-            "maintainer_url": "https://www.koeitecmo.co.jp/",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "package",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "",
-            "releases": {
-                "1.0.5": {
-                    "changelog": "更正开发者/发布者身份标注：开发者（maintainer）为游戏权利方 Tecmo/Tehkan（Koei Tecmo），发布者（distributor）为离线包装发布者 MisiteQ；游戏页面页脚同步明确两重身份。",
-                    "os_min_version": "0.9.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./bombjackgame/fpk/bombjackgame-1.0.5-x86.fpk",
-                            "sha256": "c9ef3ecff9fead4f6280d14053136abf49e5fea44f8f3e9b9d6c54ad2bae80b9",
-                            "size": 1149432
-                        },
-                        "arm": {
-                            "download_url": "./bombjackgame/fpk/bombjackgame-1.0.5-arm.fpk",
-                            "sha256": "8784233564044f2d1d244af531188e3eb5cb433d59946d3af9ccfd5b091d8f77",
-                            "size": 1149439
-                        }
-                    },
-                    "updated_at": "2026-09-25T19:43:05+08:00"
-                }
-            }
-        },
-        "qlink2desktop": {
-            "display_name": "QLink2Desktop",
-            "desc": "把端口、Docker、局域网或公网服务一键放到飞牛桌面：反向代理、SSH 隧道、TCP/UDP 端口转发，零端口接入。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "系统工具"
-            ],
-            "icon_url": "./qlink2desktop/ICON.PNG",
-            "readme_url": "./qlink2desktop/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/QLink2Desktop/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "root",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "",
-            "releases": {
-                "1.2.10": {
-                    "changelog": "修复「所有用户可见」关闭后不生效（Issue #1）：新增「仅内网」外网模式，端口直连时放弃 FN Connect 中继、让「仅管理员可见」在内网真正生效；中继（飞牛 ID）模式下编辑器禁用并固定勾选该开关并给出原因与替代方案，不再静默忽略用户设置。",
-                    "os_min_version": "0.9.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./qlink2desktop/fpk/qlink2desktop-1.2.10-x86.fpk",
-                            "sha256": "d10b8f50491fa6390584c3e1ecc35422dea691b9cc7602a786e3e64c4d2dcfde",
-                            "size": 4355602
-                        },
-                        "arm": {
-                            "download_url": "./qlink2desktop/fpk/qlink2desktop-1.2.10-arm.fpk",
-                            "sha256": "565e1a4afad80574a48578f888b5f5c0bcd0187b0ab56308956d9bf8ae3eac8d",
-                            "size": 3987999
-                        }
-                    },
-                    "updated_at": "2026-11-20T08:18:20+08:00"
-                }
-            }
-        },
-        "qdocumentdistributor": {
-            "display_name": "QDD 文档分发",
-            "desc": "fnOS 文档分发与授权工具：多目录扫描自动分类（类型 + 关键词）、全类型在线预览、批量打包 / Excel 导出、多用户目录授权，适合团队共享资料。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "系统工具",
-                "教育学习"
-            ],
-            "icon_url": "./qdocumentdistributor/ICON.PNG",
-            "readme_url": "./qdocumentdistributor/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/QDocument-Distributor/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "package",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "9585",
-            "releases": {
-                "1.0.8": {
-                    "changelog": "v1.0.8 安全加固（飞牛审核要求）：应用不再以 root 运行（config/privilege run-as=package）；文件接口（browse/download/download_zip/zipjob/upload）统一加存储卷安全闸，真实路径必须规范化后落在 /vol* 卷内，禁止访问 /、/etc、/usr，禁止符号链接绕过。",
-                    "os_min_version": "0.9.0",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./qdocumentdistributor/fpk/qdocumentdistributor-1.0.8-x86.fpk",
-                            "sha256": "239871a3a7f8ae8937d4994f18a5aa723cab335d5c68592f15448443ff4f0c4a",
-                            "size": 6121916
-                        },
-                        "arm": {
-                            "download_url": "./qdocumentdistributor/fpk/qdocumentdistributor-1.0.8-arm.fpk",
-                            "sha256": "18696a0fe6120f9ffa69fca5f30e8dbfb3ea586d7a2b803376c386c6d6a58cca",
-                            "size": 5896497
-                        }
-                    },
-                    "updated_at": "2026-12-07T22:00:00+08:00"
-                }
-            }
-        },
-        "QReNamer": {
-            "display_name": "QReNamer 批量重命名",
-            "desc": "飞牛 fnOS 上的批量文件重命名工作台：规则链、实时预览、冲突检测、预设保存，对标桌面端 renamer 交互。",
-            "platform": [
-                "x86",
-                "arm"
-            ],
-            "categories": [
-                "系统工具"
-            ],
-            "icon_url": "./QReNamer/ICON.PNG",
-            "readme_url": "./QReNamer/README.md",
-            "bug_report_url": "https://github.com/MisiteQ/QReNamer/issues",
-            "maintainer": "Misite齊",
-            "maintainer_url": "https://github.com/MisiteQ",
-            "distributor": "MisiteQ",
-            "distributor_url": "https://github.com/MisiteQ/FnDepot",
-            "run_as": "package",
-            "install_type": "",
-            "is_docker": false,
-            "service_port": "",
-            "releases": {
-                "0.1.0": {
-                    "changelog": "首次发布：在 NAS 上对文件批量重命名，支持替换/删除/插入/序号/大小写/简繁转换/元数据等规则链，实时预览、冲突检测、预设保存，深色控制台风格界面。",
-                    "os_min_version": "1.1.3100",
-                    "packages": {
-                        "x86": {
-                            "download_url": "./QReNamer/fpk/QReNamer-0.1.0-x86.fpk",
-                            "sha256": "55e8662bfeece63f220993765f1460940a573fc926cfbc5ade59be12d0dd6ee4",
-                            "size": 2996650
-                        },
-                        "arm": {
-                            "download_url": "./QReNamer/fpk/QReNamer-0.1.0-arm.fpk",
-                            "sha256": "2d2191e44b2ed8288fa646cc6bf81ade3ba8f89a75e8e9d94a7ae89d40fffbaa",
-                            "size": 3084040
-                        }
-                    },
-                    "updated_at": "2026-12-17T12:46:00+08:00"
-                }
-            }
+          },
+          "updated_at": "2026-10-23T10:10:12+08:00"
         }
+      }
+    },
+    "fnmonitor": {
+      "display_name": "fnMonitor",
+      "desc": "fnOS 系统监控面板：实时监控 CPU、内存、磁盘、网络、温度、功耗、GPU 与 Docker，支持历史趋势记录。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "https://github.com/MisiteQ/fnmonitor/releases/download/2.42.36/ICON_256.PNG",
+      "readme_url": "./fnmonitor/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/fnmonitor/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "8777",
+      "releases": {
+        "2.42.36": {
+          "changelog": "v2.42.36 商店版统一网关 504 修复 + 飞牛窗口切换落库 + EVO 4 风扇直读权限（PR #60，感谢 @prcyu 实机排查）<br>① 网关 504：socket 服务线程不再受 APPSTORE_MODE 守护，始终启动，TCP 8777 与 unix socket 两条路并存<br>② 飞牛窗口切换落库：安装/升级回调写入 sudoers 白名单（限定 psql 参数与目标库 appcenter/trim_sac），运行期 sync_launcher_db() 真正写库；apply_launcher_entry 不再吞 psql 失败<br>③ EVO 4 风扇/电压：仅 root 回调复制专用 python3 到数据分区并 setcap cap_sys_rawio=ep，cmd/main 优先使用，失败回退系统 python3",
+          "updated_at": "2026-12-19T12:00:00+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "./fnmonitor/fpk/fnmonitor-2.42.36-x86.fpk",
+              "sha256": "4a318d5b5a843a8cf43e804d7696a9015d76d94774d13e613fe52200f3880b55",
+              "size": 767815
+            },
+            "arm": {
+              "download_url": "./fnmonitor/fpk/fnmonitor-2.42.36-arm.fpk",
+              "sha256": "f7e77b4b80c2be7581d2cf96018be1800621e44a728fd71f90c51dbbd7b5c748",
+              "size": 767800
+            }
+          }
+        },
+        "2.42.35": {
+          "changelog": "v2.42.35 ZFS 池成员盘误标「未挂载」修复 + 打开方式切换报错静默（Issue #54 / #58）<br>① ZFS 成员盘归属识别（Issue #54）：成员盘（fstype=zfs_member）此前一律误标「未挂载」、容量列无使用率，存在被误当空闲盘拆下/格式化的风险。现后端从 lsblk 识别 zfs_member 成员盘并下发 zfs_member/zfs_mount 字段：单池时直接归属该池挂载点；多池且有 zpool 时解析 zpool status -P 的 by-partuuid 精确反查；无 zpool 时不猜归属。容量列保留盘裸容量口径<br>② 成员盘标签与警示条：前端显示「ZFS 池成员 · volN」；硬盘概述区追加警示条「ZFS 池成员盘 N 块正承载池数据，请勿当作空闲盘拆下或格式化」<br>③ 打开方式切换报错静默（Issue #58）：切换「飞牛桌面打开方式」时，运行期写系统路径 ui/config 与应用中心数据库的失败（Permission denied / sudo 需密码）不再弹给用户，改为仅写 server.log",
+          "updated_at": "2026-12-18T12:30:00+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "x86": {
+              "download_url": "./fnmonitor/fpk/fnmonitor-2.42.35-x86.fpk",
+              "sha256": "719a497c80dfec4a721c9c8ffc4cc3d2dccba27153fe6b37cc7415356b3c46b8",
+              "size": 765291
+            },
+            "arm": {
+              "download_url": "./fnmonitor/fpk/fnmonitor-2.42.35-arm.fpk",
+              "sha256": "5982aa4e9e14d6ff320dbe9ae728d6afde40178e04828a25c23ddf3ddd8c5004",
+              "size": 765297
+            }
+          }
+        }
+      }
+    },
+    "github-plus-plus": {
+      "display_name": "GitHub++ 加速器",
+      "desc": "飞牛 NAS 上的 GitHub / Docker 加速器：智能测速自动择优加速通道，支持 Git 克隆、网页加速、Release/raw 下载与 Docker 拉取加速，内置 Web 控制台。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "./github-plus-plus/ICON.PNG",
+      "readme_url": "./github-plus-plus/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/github-plus-plus/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "7717",
+      "releases": {
+        "1.0.7": {
+          "changelog": "飞牛 Docker 管理适配：自动写入镜像加速并切换当前镜像源，保存原状态支持「取消应用」无损还原，无法识别环境回退 daemon.json；安全加固：默认密码强制修改、未改密前接口返回 403、密码不再回显；修复 /api/docker 路由与未知 API 路径响应。已知问题（待排查，非本版引入）：codeload.github.com 拉取 archive 返回 403 Invalid input；gist.github.com 直连探测持续 TLS 失败。",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "x86": {
+              "download_url": "./github-plus-plus/fpk/github-plus-plus-1.0.7-x86.fpk",
+              "sha256": "d8eb60266a27d724be6d7ea828cc1cb91162b9cd2b0ae9fa8f7b1ac5f793ff4c",
+              "size": 3728389
+            },
+            "arm": {
+              "download_url": "./github-plus-plus/fpk/github-plus-plus-1.0.7-arm.fpk",
+              "sha256": "770cd8c943c33aac42e20abe91fab873c94e47947e90f805d3f8bbefaa42f792",
+              "size": 3389613
+            }
+          },
+          "updated_at": "2026-11-18T09:16:18+08:00"
+        }
+      }
+    },
+    "com.qweather.widget": {
+      "display_name": "时钟天气QTWeather",
+      "desc": "桌面时钟+天气小部件：大号时钟带农历，与实时天气、5天预报可独立开关；支持全透明、配色、字号与自定义字体，中国天气网数据无需 Key。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "生活服务"
+      ],
+      "icon_url": "./com.qweather.widget/ICON.PNG",
+      "readme_url": "./com.qweather.widget/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/QTWeather/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "5698",
+      "releases": {
+        "3.0.8": {
+          "changelog": "修复「升级弹窗无法更新 / Request failed」与升级瞬间桌面断链的补丁真正落盘：nginx 一律优雅 reload、绝不 restart；安装/升级回调修正启动脚本路径并后台启动；start 增加 flock 并发保护；移除 ui/config 的 accessPerm。",
+          "updated_at": "2026-11-19T09:04:54+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "x86": {
+              "download_url": "./com.qweather.widget/fpk/com.qweather.widget-3.0.8-x86.fpk",
+              "sha256": "0cf1e08cf58ed27279e1fb08d5a93f1a47aba6eebb9e81754054b6ae11e43725",
+              "size": 466610
+            },
+            "arm": {
+              "download_url": "./com.qweather.widget/fpk/com.qweather.widget-3.0.8-arm.fpk",
+              "sha256": "a45c1f09e2305102bcd47f184f05753b1211128de0dfcbc22649e0810a642ba4",
+              "size": 466610
+            }
+          }
+        }
+      }
+    },
+    "bombjackgame": {
+      "display_name": "炸弹杰克",
+      "desc": "经典 FC《Mighty Bomb Jack》离线版：飞牛桌面直接玩，6 槽位存档、改键、截图、全屏，纯本地无端口无后台。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "游戏地带"
+      ],
+      "icon_url": "./bombjackgame/ICON.PNG",
+      "readme_url": "./bombjackgame/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/mighty-bomb-jack/issues",
+      "maintainer": "Tecmo / Tehkan (Koei Tecmo)",
+      "maintainer_url": "https://www.koeitecmo.co.jp/",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "",
+      "releases": {
+        "1.0.5": {
+          "changelog": "更正开发者/发布者身份标注：开发者（maintainer）为游戏权利方 Tecmo/Tehkan（Koei Tecmo），发布者（distributor）为离线包装发布者 MisiteQ；游戏页面页脚同步明确两重身份。",
+          "os_min_version": "0.9.0",
+          "packages": {
+            "x86": {
+              "download_url": "./bombjackgame/fpk/bombjackgame-1.0.5-x86.fpk",
+              "sha256": "c9ef3ecff9fead4f6280d14053136abf49e5fea44f8f3e9b9d6c54ad2bae80b9",
+              "size": 1149432
+            },
+            "arm": {
+              "download_url": "./bombjackgame/fpk/bombjackgame-1.0.5-arm.fpk",
+              "sha256": "8784233564044f2d1d244af531188e3eb5cb433d59946d3af9ccfd5b091d8f77",
+              "size": 1149439
+            }
+          },
+          "updated_at": "2026-09-25T19:43:05+08:00"
+        }
+      }
+    },
+    "qlink2desktop": {
+      "display_name": "QLink2Desktop",
+      "desc": "把端口、Docker、局域网或公网服务一键放到飞牛桌面：反向代理、SSH 隧道、TCP/UDP 端口转发，零端口接入。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "./qlink2desktop/ICON.PNG",
+      "readme_url": "./qlink2desktop/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/QLink2Desktop/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "",
+      "releases": {
+        "1.2.10": {
+          "changelog": "修复「所有用户可见」关闭后不生效（Issue #1）：新增「仅内网」外网模式，端口直连时放弃 FN Connect 中继、让「仅管理员可见」在内网真正生效；中继（飞牛 ID）模式下编辑器禁用并固定勾选该开关并给出原因与替代方案，不再静默忽略用户设置。",
+          "os_min_version": "0.9.0",
+          "packages": {
+            "x86": {
+              "download_url": "./qlink2desktop/fpk/qlink2desktop-1.2.10-x86.fpk",
+              "sha256": "d10b8f50491fa6390584c3e1ecc35422dea691b9cc7602a786e3e64c4d2dcfde",
+              "size": 4355602
+            },
+            "arm": {
+              "download_url": "./qlink2desktop/fpk/qlink2desktop-1.2.10-arm.fpk",
+              "sha256": "565e1a4afad80574a48578f888b5f5c0bcd0187b0ab56308956d9bf8ae3eac8d",
+              "size": 3987999
+            }
+          },
+          "updated_at": "2026-11-20T08:18:20+08:00"
+        }
+      }
+    },
+    "qdocumentdistributor": {
+      "display_name": "QDD 文档分发",
+      "desc": "fnOS 文档分发与授权工具：多目录扫描自动分类（类型 + 关键词）、全类型在线预览、批量打包 / Excel 导出、多用户目录授权，适合团队共享资料。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "系统工具",
+        "教育学习"
+      ],
+      "icon_url": "./qdocumentdistributor/ICON.PNG",
+      "readme_url": "./qdocumentdistributor/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/QDocument-Distributor/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "9585",
+      "releases": {
+        "1.0.8": {
+          "changelog": "v1.0.8 安全加固（飞牛审核要求）：应用不再以 root 运行（config/privilege run-as=package）；文件接口（browse/download/download_zip/zipjob/upload）统一加存储卷安全闸，真实路径必须规范化后落在 /vol* 卷内，禁止访问 /、/etc、/usr，禁止符号链接绕过。",
+          "os_min_version": "0.9.0",
+          "packages": {
+            "x86": {
+              "download_url": "./qdocumentdistributor/fpk/qdocumentdistributor-1.0.8-x86.fpk",
+              "sha256": "239871a3a7f8ae8937d4994f18a5aa723cab335d5c68592f15448443ff4f0c4a",
+              "size": 6121916
+            },
+            "arm": {
+              "download_url": "./qdocumentdistributor/fpk/qdocumentdistributor-1.0.8-arm.fpk",
+              "sha256": "18696a0fe6120f9ffa69fca5f30e8dbfb3ea586d7a2b803376c386c6d6a58cca",
+              "size": 5896497
+            }
+          },
+          "updated_at": "2026-12-07T22:00:00+08:00"
+        }
+      }
+    },
+    "QReNamer": {
+      "display_name": "QReNamer 批量重命名",
+      "desc": "飞牛 fnOS 上的批量文件重命名工作台：规则链、实时预览、冲突检测、预设保存，对标桌面端 renamer 交互。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "./QReNamer/ICON.PNG",
+      "readme_url": "./QReNamer/README.md",
+      "bug_report_url": "https://github.com/MisiteQ/QReNamer/issues",
+      "maintainer": "Misite齊",
+      "maintainer_url": "https://github.com/MisiteQ",
+      "distributor": "MisiteQ",
+      "distributor_url": "https://github.com/MisiteQ/FnDepot",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "",
+      "releases": {
+        "0.1.6": {
+          "changelog": "修复桌面图标打开 404：统一网关自动注册，网关路径大小写与包名对齐。",
+          "os_min_version": "1.1.3100",
+          "packages": {
+            "x86": {
+              "download_url": "./QReNamer/fpk/QReNamer-0.1.6-x86.fpk",
+              "sha256": "176fca4f985c8f49b430cf78d52929412d4e297c61499adcbabb30b98ef9eb89",
+              "size": 6271252
+            },
+            "arm": {
+              "download_url": "./QReNamer/fpk/QReNamer-0.1.6-arm.fpk",
+              "sha256": "75dc0ee80eb6b9e4c5736a6bc29db742b3e3079c827ce196f4bc537d83013594",
+              "size": 5754910
+            }
+          },
+          "updated_at": "2026-12-20T00:25:00+08:00"
+        }
+      }
     }
+  }
 }
